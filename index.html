@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blue Gaming</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#07174b">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <a class="brand" href="#" aria-label="Blue Gaming">🎮 <span>BLUE GAMING</span></a>
+      <button id="language" class="language" type="button">EN</button>
+    </header>
+
+    <section class="hero">
+      <div class="controller" aria-hidden="true">🎮</div>
+      <h1>BLUE GAMING</h1>
+      <p id="tagline">Dein Gaming · Dein Web</p>
+    </section>
+
+    <form id="search" class="search" role="search">
+      <label for="query" class="sr-only">Suchen</label>
+      <input id="query" type="search" placeholder="Google-Suche eingeben …" autocomplete="off">
+      <button type="submit" aria-label="Suchen">🔍</button>
+    </form>
+
+    <section>
+      <h2 id="favoritesTitle">Deine Favoriten</h2>
+      <div class="favorites">
+        <a class="card" href="https://www.google.com" target="_blank" rel="noopener"><b class="google">G</b><span>Google</span></a>
+        <a class="card" href="https://play.google.com" target="_blank" rel="noopener"><b class="play">▶</b><span>Play Store</span></a>
+        <a class="card" href="https://www.youtube.com" target="_blank" rel="noopener"><b class="youtube">▶</b><span>YouTube</span></a>
+        <a class="card" href="https://discord.com" target="_blank" rel="noopener"><b class="discord">◕</b><span>Discord</span></a>
+      </div>
+    </section>
+
+    <nav class="bottomNav" aria-label="Hauptnavigation">
+      <a class="active" href="#" aria-label="Start">⌂</a>
+      <a href="#favoritesTitle" aria-label="Favoriten">🎮</a>
+      <a href="#" aria-label="Apps">▦</a>
+      <a href="#" aria-label="Verlauf">◷</a>
+    </nav>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
